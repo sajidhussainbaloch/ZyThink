@@ -1,0 +1,5 @@
+Zylnio/
+*zzy*keys*.txt
+**/*keys*.txt
+.DS_Store
+Thumbs.db

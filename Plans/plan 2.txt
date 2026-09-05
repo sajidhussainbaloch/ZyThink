@@ -1,0 +1,515 @@
+If you want to think like a **founder + product manager + software architect + senior engineer**, then the phases should not be "UI first."
+
+The real order is:
+
+# Phase 1 — Product Architecture
+
+## Goal
+
+Define exactly what Zylnio is.
+
+### Deliverables
+
+```text
+Product Vision
+Mission
+Target Users
+Core Problem
+Unique Selling Proposition
+```
+
+### Questions
+
+* Why will users use Zylnio instead of YouTube?
+* Why not Udemy?
+* Why not ChatGPT?
+* Why not Coursera?
+
+### Final Output
+
+```text
+Zylnio is an AI-powered learning operating system that transforms online content into structured learning journeys with AI guidance, projects, notes, quizzes, and progress tracking.
+```
+
+---
+
+# Phase 2 — Domain Modeling
+
+Engineers do this before coding.
+
+## Goal
+
+Define every object in the system.
+
+### Core Entities
+
+```text
+User
+
+Learning Space
+
+Lesson
+
+Video
+
+Quiz
+
+Flashcard
+
+Project
+
+Note
+
+Notification
+
+Achievement
+
+Study Group
+
+API Key
+
+AI Model
+```
+
+### Output
+
+Complete system domain map.
+
+---
+
+# Phase 3 — User Journey Architecture
+
+## Goal
+
+Map every possible path.
+
+### Example
+
+```text
+Visitor
+ ↓
+Signup
+ ↓
+Create Learning Goal
+ ↓
+AI Creates Course
+ ↓
+Learning Space
+ ↓
+Watch Lesson
+ ↓
+Generate Notes
+ ↓
+Take Quiz
+ ↓
+Update Progress
+ ↓
+Continue Tomorrow
+```
+
+### Output
+
+Complete user flow.
+
+---
+
+# Phase 4 — Learning Engine Design
+
+This is your most important phase.
+
+## Goal
+
+Define how learning works.
+
+### Input
+
+```text
+Learn React in 30 Days
+```
+
+### Engine Produces
+
+```text
+Roadmap
+
+Schedule
+
+Lessons
+
+Videos
+
+Projects
+
+Quizzes
+
+Flashcards
+```
+
+### Output
+
+Learning Engine Blueprint
+
+---
+
+# Phase 5 — AI Architecture
+
+## Goal
+
+Design AI system.
+
+### AI Responsibilities
+
+```text
+Course Generation
+
+Quiz Generation
+
+Flashcard Generation
+
+Notes Generation
+
+Project Generation
+
+Tutor Chat
+
+Video Explanation
+
+Progress Analysis
+```
+
+### Output
+
+AI Service Map
+
+---
+
+# Phase 6 — Content Architecture
+
+## Goal
+
+Design content pipeline.
+
+### Sources
+
+```text
+YouTube
+
+Documentation
+
+Articles
+
+User Notes
+
+Projects
+```
+
+### Important
+
+DO NOT search YouTube every time.
+
+### Instead
+
+```text
+Search Once
+Store Results
+Reuse Results
+```
+
+### Output
+
+Content Retrieval Architecture
+
+---
+
+# Phase 7 — Data Architecture
+
+## Goal
+
+Design database structure.
+
+### Main Tables
+
+```text
+users
+
+learning_spaces
+
+lessons
+
+videos
+
+notes
+
+quizzes
+
+flashcards
+
+projects
+
+notifications
+
+groups
+
+api_keys
+```
+
+### Output
+
+Database ERD
+
+(Entity Relationship Diagram)
+
+---
+
+# Phase 8 — Platform Architecture
+
+## Goal
+
+Design all platforms.
+
+### Web
+
+```text
+Landing Page
+
+Dashboard
+
+Learning Space
+```
+
+### Desktop
+
+```text
+Learning Focus Mode
+
+Coding Environment
+
+Downloads
+```
+
+### Mobile
+
+```text
+Quick Learning
+
+Notes
+
+Flashcards
+
+Notifications
+```
+
+### Output
+
+Platform Blueprint
+
+---
+
+# Phase 9 — UI/UX Architecture
+
+Only now do we start UI.
+
+## Goal
+
+Design screens.
+
+### Screens
+
+```text
+Landing
+
+Login
+
+Signup
+
+Dashboard
+
+Create Course
+
+Learning Space
+
+Notes
+
+Projects
+
+Settings
+
+Profile
+```
+
+### Output
+
+Screen Inventory
+
+---
+
+# Phase 10 — Collaboration Architecture
+
+## Goal
+
+Design social features.
+
+### Features
+
+```text
+Study Groups
+
+Shared Notes
+
+Challenges
+
+Leaderboards
+
+Mentors
+
+Accountability Partners
+```
+
+### Output
+
+Community System Blueprint
+
+---
+
+# Phase 11 — Growth Architecture
+
+## Goal
+
+Make product grow itself.
+
+### Features
+
+```text
+Certificates
+
+LinkedIn Sharing
+
+Public Profiles
+
+Achievements
+
+Referral Program
+```
+
+### Output
+
+Growth Engine
+
+---
+
+# Phase 12 — Business Architecture
+
+## Goal
+
+Design monetization.
+
+### Free
+
+```text
+3 Learning Spaces
+
+Basic AI
+
+Limited Generation
+```
+
+### Pro
+
+```text
+Unlimited Spaces
+
+Premium Models
+
+Advanced Analytics
+
+Priority Generation
+```
+
+### Enterprise
+
+```text
+Teams
+
+Managers
+
+Reporting
+```
+
+### Output
+
+Revenue Model
+
+---
+
+# Phase 13 — System Architecture
+
+This is the engineer phase.
+
+## Goal
+
+Connect everything.
+
+### Final Architecture
+
+```text
+Users
+ │
+ ▼
+Frontend
+(Web/Mobile/Desktop)
+ │
+ ▼
+API Gateway
+ │
+ ├── Authentication
+ │
+ ├── Learning Engine
+ │
+ ├── AI Engine
+ │
+ ├── Quiz Engine
+ │
+ ├── Notes Engine
+ │
+ ├── Notification Engine
+ │
+ └── Analytics Engine
+ │
+ ▼
+PostgreSQL
+ │
+ ▼
+Redis Cache
+ │
+ ▼
+YouTube Content Library
+ │
+ ▼
+OpenRouter Models
+```
+
+### Output
+
+Complete Zylnio Technical Blueprint
+
+---
+
+At the end of these 13 phases, you should have produced:
+
+```text
+1. Product Specification
+2. Domain Model
+3. User Flows
+4. Learning Engine Design
+5. AI Architecture
+6. Content Architecture
+7. Database Design
+8. Platform Design
+9. UI/UX Design
+10. Community Design
+11. Growth Design
+12. Business Model
+13. Technical System Blueprint
+```
+
+This is the same order many startups and software architects use before serious development begins. It prevents building features first and discovering later that the foundation is wrong.
